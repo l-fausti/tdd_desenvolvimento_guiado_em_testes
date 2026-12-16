@@ -1,18 +1,16 @@
-# tdd_desenvolvimento_guiado_em_testes
-
 ## Calculadora TDD
 
-Implementação de uma calculadora em .NET Core 3.1, desenvolvida com testes automatizados usando xUnit.
+ImplementaÃ§Ã£o de uma calculadora em .NET Core 3.1, desenvolvida com testes automatizados usando xUnit.
 
 ### Funcionalidades
 
-- Soma, subtração, multiplicação e divisão de números inteiros.
-- Exceção `DivideByZeroException` para tentativas de divisão por zero.
-- Histórico das três operações mais recentes, incluindo resultado e data informada na criação da calculadora.
+- Soma, subtraÃ§Ã£o, multiplicaÃ§Ã£o e divisÃ£o de nÃºmeros inteiros.
+- ExceÃ§Ã£o `DivideByZeroException` para tentativas de divisÃ£o por zero.
+- HistÃ³rico das trÃªs operaÃ§Ãµes mais recentes, incluindo resultado e data informada na criaÃ§Ã£o da calculadora.
 
 ### Testes
 
-O projeto `TesteTdd` cobre os cálculos com diferentes entradas, a divisão por zero e a limitação do histórico a três registros.
+O projeto `TesteTdd` cobre os cÃ¡lculos com diferentes entradas, a divisÃ£o por zero e a limitaÃ§Ã£o do histÃ³rico a trÃªs registros.
 
 Para executar os testes:
 
